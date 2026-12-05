@@ -9,7 +9,7 @@ from PyQt5.QtWidgets import (
 )
 
 import crypto
-
+from _version import __version__
 STYLE = """
 * { font-family: 'Segoe UI', Arial; font-size: 10pt; color: #e6e9ef; }
 QMainWindow, #root { background: #151922; }
@@ -128,7 +128,7 @@ class EncryptionApp(QMainWindow):
         super().__init__()
         self.worker = None
         self.directory = ""
-        self.setWindowTitle("FolderVault")
+        self.setWindowTitle(f"FolderVault v{__version__}")
         self.setMinimumSize(560, 640)
         self.resize(680, 780)
 
